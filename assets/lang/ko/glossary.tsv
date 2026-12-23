@@ -1,0 +1,44 @@
+# 한국어 용어집 초안. 영어 원문, 한국어, 용례를 탭으로 구분한다.
+# 메뉴와 버튼은 간결한 명사형, 안내는 격식 있는 문장으로 작성한다.
+Atreides	아트레이데스	가문 이름
+Harkonnen	하코넨	가문 이름
+Ordos	오르도스	가문 이름
+House	가문	세력의 공식 명칭
+Spice	스파이스	채취 자원
+Harvester	하베스터	스파이스 채취 차량
+Sardaukar	사다우카	황제 직속 정예병
+Fremen	프레멘	아라키스 원주민
+Mentat	멘타트	가문 참모
+Sandworm	모래벌레	사막 생물
+Refinery	정제소	스파이스 처리 시설
+Construction Yard	건설소	건물 건설 시설
+Carryall	캐리올	차량 수송기
+Unit	유닛	조작 가능한 개체
+Building	건물	건설 가능한 시설
+Base	기지	거점. 다른 문맥에서 기본값을 뜻할 수 있음
+Campaign	캠페인	이어지는 임무 모음
+Mission	임무	캠페인이나 사용자 지도의 개별 임무
+Skirmish	모의 전투	독립 전투
+Briefing	작전 설명	임무 시작 전 지시
+Map	지도	전장과 편집기 공통
+Map editor	지도 편집기	지도 제작 도구
+Tile	타일	지도 크기의 기준 단위
+Rock	암반 지대	건설 가능한 지형
+Start flag	시작 깃발	시작 위치를 나타내는 표식
+AI assistant	AI 도우미	MCP로 연결하는 외부 도구
+Original	원작	원작 그래픽 또는 규칙
+Enhanced	개선형	개선된 그래픽 또는 규칙
+Modern	현대식	조작 방식과 AI
+Classic	클래식	원작과 별도 선택지일 때 구분
+Art pack	그래픽 팩	그래픽 자료 묶음
+Launcher	실행기	실행과 업데이트 도구
+Release page	배포 페이지	버전별 배포 정보
+Update	업데이트	명령과 작업 이름
+Check again	다시 확인	업데이트 확인 재시도
+Start game	게임 시작	실행 명령
+Save game	게임 저장	저장 명령
+Load game	게임 불러오기	불러오기 명령
+Options	설정	환경 설정 화면
+Graphics	그래픽	화면 설정 범주
+Language	언어	언어 선택 메뉴
+Connection code	연결 코드	로컬 연결 승인에 쓰는 코드
