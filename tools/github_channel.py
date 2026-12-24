@@ -5,7 +5,7 @@ import json
 import re
 
 LANGUAGE = 'LLYLILLL/OpenD2K-Korean'
-RENDERER = 'LLYLILLL/OpenD2K-Renderer'
+RENDERER = 'LLYLILLL/Launcher'
 
 
 class ChannelError(Exception):

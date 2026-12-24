@@ -17,7 +17,7 @@
 
 ## 6번 렌더러 비교
 
-[실행별 기록 및 검증 파일 지문](https://github.com/LLYLILLL/OpenD2K-Renderer/blob/main/benchmarks/renderer.json) · RTX 3080 · Windows x64 · Vulkan · 3840×2160
+[실행별 기록 및 검증 파일 지문](https://github.com/LLYLILLL/Launcher/blob/render-6/benchmarks/renderer.json) · RTX 3080 · Windows x64 · Vulkan · 3840×2160
 
 6번 실행 파일에서 `D2K_KO_NO_GRID=1`을 지정하면 5번의 지형 수식을 사용합니다. 변수를 제거하면 6번의 조회표를 사용합니다. 3D Reimagined, 사진 지형, 자연색, 100% 렌더링 배율, 4배 MSAA, 16배 이방성 필터링, HDR 장면, 조밀한 지면, 영화 수준 효과와 그림자를 유지합니다. 테스트 버전의 첫 실행은 동일하게 그래픽 팩 경로 변경을 반영합니다.
 
@@ -60,7 +60,7 @@
 
 ## 5번 렌더러 비교
 
-[측정값 및 실행 파일 지문](https://github.com/LLYLILLL/OpenD2K-Renderer/blob/main/benchmarks/renderer-v5.json) · RTX 3080 · Windows x64 · Vulkan · 4K 출력 버퍼
+[측정값 및 실행 파일 지문](https://github.com/LLYLILLL/Launcher/blob/render-6/benchmarks/renderer-v5.json) · RTX 3080 · Windows x64 · Vulkan · 4K 출력 버퍼
 
 같은 버전의 실행 파일에서 `D2K_KO_GENERIC=1`을 지정하면 4번의 지형 경로로 실행됩니다. 변수를 제거하면 지도 안쪽에서만 새 경로를 선택합니다. 아래 세 장면을 4번, 5번, 5번, 4번 순으로 교차 실행했습니다. 한 번에 10초간 실행하고 프레임 로그의 4.5초 이상 8.8초 미만 구간을 비교했습니다.
 
@@ -103,7 +103,7 @@
 
 ## 4번 렌더러 비교
 
-[수치와 빌드 지문](https://github.com/LLYLILLL/OpenD2K-Renderer/blob/main/benchmarks/renderer-v4.json) · Windows x64 · RTX 3080 · Vulkan · 동일 실행 파일
+[수치와 빌드 지문](https://github.com/LLYLILLL/Launcher/blob/render-6/benchmarks/renderer-v4.json) · Windows x64 · RTX 3080 · Vulkan · 동일 실행 파일
 
 각 장면은 기본, 최적화, 최적화, 기본 순서로 10초씩 실행했습니다. 게임 프레임 로그의 4.5초 이상 8.8초 미만에 해당하는 프레임 시간을 평균한 뒤 초당 프레임 수로 환산했습니다. 아래는 조건별 두 번의 측정 범위입니다.
 
